@@ -77,7 +77,7 @@ The table lists the exact filenames expected by the supplied scripts. Run a scri
 | ETTh2 | `ETT-small/ETTh2.csv` | 7 | Included | [ETTh2](./scripts/TVTS/TVTS_ETTh2.sh) |
 | ETTm1 | `ETT-small/ETTm1.csv` | 7 | Included | [ETTm1](./scripts/TVTS/TVTS_ETTm1.sh) |
 | ETTm2 | `ETT-small/ETTm2.csv` | 7 | Included | [ETTm2](./scripts/TVTS/TVTS_ETTm2.sh) |
-| Electricity (ECL) | `electricity/electricity.csv` | 321 | Included | [ECL](./scripts/TVTS/TVTS_ECL.sh) |
+| Electricity (ECL) | `electricity/electricity.csv` | 321 | Supply separately | [ECL](./scripts/TVTS/TVTS_ECL.sh) |
 | Exchange | `exchange_rate/exchange_rate.csv` | 8 | Supply separately | [Exchange](./scripts/TVTS/TVTS_Exchange.sh) |
 | Weather | `weather/weather.csv` | 21 | Supply separately | [Weather](./scripts/TVTS/TVTS_Weather.sh) |
 | Traffic | `traffic/traffic.csv` | 862 | Supply separately | [Traffic](./scripts/TVTS/TVTS_Traffic.sh) |
