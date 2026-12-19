@@ -1,0 +1,11 @@
+numpy==1.24.3
+matplotlib==3.7.5
+pandas==2.0.3
+scikit-learn==1.3.2
+torch==2.4.1
+einops==0.8.1
+sktime==0.29.1
+patool==1.12
+tqdm==4.67.3
+torch-dct==0.1.6
+scipy==1.10.1
