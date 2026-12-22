@@ -6,7 +6,7 @@
   <sup>1</sup> University of Electronic Science and Technology of China · <sup>2</sup> Southwest University of Nationalities · <sup>3</sup> Zhejiang University<br>
   <sub>* Corresponding author</sub>
 </p>
-<p align="center"><a href="https://openreview.net/pdf?id=Vc0gD44udA"><strong>Paper (PDF)</strong></a> · <a href="#quick-start">Quick start</a> · <a href="#benchmark-results">Results</a> · <a href="#additional-experiments">Additional experiments</a> · <a href="#paper-figure-index">Figures</a> · <a href="#repository-map">Code</a> · <a href="#citation">BibTeX</a></p>
+<p align="center"><a href="https://arxiv.org/pdf/2612.32872"><strong>Paper (PDF)</strong></a> · <a href="#quick-start">Quick start</a> · <a href="#benchmark-results">Results</a> · <a href="#additional-experiments">Additional experiments</a> · <a href="#paper-figure-index">Figures</a> · <a href="#repository-map">Code</a> · <a href="#citation">BibTeX</a></p>
 
 A traffic disturbance can reach sensor B before sensor A, even when their traces look alike. Likewise, a frequency that matters near the end of the observation window need not matter equally near its beginning. **TVTS learns both which frequencies matter at each time position and which variables help predict others.** It combines the two in a multi-step forecast without requiring a known graph or future observations.
 
